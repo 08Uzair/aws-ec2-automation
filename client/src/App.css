@@ -1,0 +1,12 @@
+@keyframes flowDown {
+  0% { height: 0%; }
+  100% { height: 100%; }
+}
+
+.vertical-flow {
+  position: absolute;
+  left: 11px;
+  width: 4px;
+  background: linear-gradient(to bottom, #6366f1, #22c55e);
+  animation: flowDown 4s linear infinite;
+}
